@@ -1,0 +1,5 @@
+Place your mysql-connector-j-x.x.x.jar file in THIS folder before running build.bat
+
+Download from: https://dev.mysql.com/downloads/connector/j/
+Choose: Platform Independent (Architecture Independent), ZIP Archive
+Extract the .jar file and put it here.

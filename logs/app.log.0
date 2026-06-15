@@ -1,0 +1,12 @@
+2026-06-14 22:28:03 [INFO   ] UserService.login – Auto-migrated password to SHA-256 hash for user: admin
+2026-06-14 22:28:03 [INFO   ] UserService.login – User logged in successfully: admin
+2026-06-14 22:29:25 [INFO   ] UserService.login – Auto-migrated password to SHA-256 hash for user: Ayub
+2026-06-14 22:29:25 [INFO   ] UserService.login – User logged in successfully: Ayub
+2026-06-15 14:27:42 [INFO   ] UserService.login – Login failed: wrong password – Ayub
+2026-06-15 14:27:47 [INFO   ] UserService.login – Login failed: wrong password – Ayub
+2026-06-15 14:27:51 [INFO   ] UserService.login – User logged in successfully: Ayub
+2026-06-15 14:29:38 [INFO   ] BloodRequestService.createRequest – Blood request created: id=4, patient=Minu, blood=B+, urgency=High
+2026-06-15 14:30:10 [INFO   ] UserService.login – Auto-migrated password to SHA-256 hash for user: ahossain
+2026-06-15 14:30:10 [INFO   ] UserService.login – User logged in successfully: ahossain
+2026-06-15 14:32:43 [INFO   ] DonorService.addDonor – Donor added: Naimul Haque (O+) id=8
+2026-06-15 14:39:08 [INFO   ] BloodRequestService.createRequest – Blood request created: id=5, patient=somoy, blood=B+, urgency=High
